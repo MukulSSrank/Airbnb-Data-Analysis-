@@ -58,13 +58,6 @@ This project highlights **data wrangling, EDA, and visualization skills** using 
 
 ---
 
-## 📸 Sample Visuals  
-| Price Distribution | Room Type Distribution | Reviews Over Time |  
-|--------------------|------------------------|-------------------|  
-| ![Price](images/price_distribution.png) | ![Room](images/room_type_distribution.png) | ![Reviews](images/reviews_trend.png) |  
-
----
-
 ## 🚀 How to Run  
 ```bash
 # Clone repository
